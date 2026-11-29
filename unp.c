@@ -1,6 +1,6 @@
 #include <stdio.h>
-#include <stdlib.h>
 #include <fcntl.h>
+#include <unistd.h>
 
 #define u32 unsigned int
 #define MAX_FW_CHUNK	(128*1024)
